@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Microsoft YaHei UI", "Segoe UI", system-ui, sans-serif;
+}
+
+body.hud-mode {
+  background: transparent !important;
+  overflow: hidden;
+  user-select: none;
+}
+
+body.dashboard-mode {
+  background-color: #0b0d12;
+  color: #e6e8ef;
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "channel": "ptr",
+  "d2core_version": "74145",
+  "counts": {
+    "affixes": 1050,
+    "uniques": 381,
+    "legendaries": 0,
+    "paragon_boards": 80,
+    "paragon_glyphs": 142,
+    "runes": 44,
+    "gems": 63
+  }
+}

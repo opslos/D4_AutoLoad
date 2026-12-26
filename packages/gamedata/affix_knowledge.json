@@ -1,0 +1,632 @@
+{
+  "schema_version": 2,
+  "season_tag": "S16-X2-CN",
+  "description": "《暗黑破坏神4》国服全词条语义分类、同义别名与槽位等效替代知识库",
+  "slot_groups": {
+    "offensive_slots": ["2", "5", "6", "7", "8", "9", "10", "11", "12"],
+    "weapon_slots": ["5", "6", "7", "11", "12"],
+    "jewelry_slots": ["8", "9", "10"],
+    "defensive_slots": ["0", "1", "3", "4"],
+    "all_slots": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"]
+  },
+  "build_element_keywords": {
+    "fire": ["火", "陨石", "火球", "火墙", "火矛", "多头蛇", "炼狱", "燃烧", "焚烧", "烈焰", "火焰", "炽热", "烧灼", "灼烧"],
+    "lightning": ["电", "闪电", "电球", "球状闪电", "链状闪电", "电冲", "雷霆", "静电", "狂雷", "电流", "闪电矛", "风暴"],
+    "cold": ["冰", "暴风雪", "冰刺", "冰霜", "寒霜", "寒冰", "冰封球", "冰刃", "冻结", "冰川"],
+    "poison": ["毒", "毒素", "剧毒", "中毒", "毒池", "毒陷阱", "毒藤", "毒爪"],
+    "shadow": ["暗影", "阴影", "枯萎", "邪爆", "黑暗", "暗影帷幕", "亡灵", "诅咒", "亵渎"],
+    "physical": ["物理", "流血", "割裂", "旋风斩", "先祖之锤", "扬石飞沙", "痛击", "猛击", "白骨", "骨矛", "压制", "大地", "穿刺", "箭雨"],
+    "holy": ["神圣", "圣光", "审判", "仲裁官", "天堂之怒", "奉献", "圣骑士", "正义"]
+  },
+  "concepts": [
+    {
+      "id": "dmg_all_x",
+      "name_zh": "全伤害增倍",
+      "category": "damage_mult",
+      "element": "all",
+      "bucket": "independent_x",
+      "aliases": ["全伤害增倍", "所有伤害增倍", "伤害增倍", "总伤害增倍", "全能伤害增倍"]
+    },
+    {
+      "id": "dmg_single_x",
+      "name_zh": "单体伤害增倍",
+      "category": "damage_mult",
+      "element": "single_target",
+      "bucket": "independent_x",
+      "aliases": ["单体伤害增倍", "对单体目标伤害增倍", "单一目标伤害增倍", "单体伤害", "对首领伤害增倍"]
+    },
+    {
+      "id": "dmg_non_phys_x",
+      "name_zh": "非物理伤害增倍",
+      "category": "damage_mult",
+      "element": "non_physical",
+      "bucket": "independent_x",
+      "aliases": ["非物理伤害增倍", "元素伤害增倍", "非物理伤害"]
+    },
+    {
+      "id": "dmg_fire_x",
+      "name_zh": "火焰伤害增倍",
+      "category": "damage_mult",
+      "element": "fire",
+      "bucket": "independent_x",
+      "aliases": ["火焰伤害增倍", "火伤增倍", "火焰伤害", "燃烧伤害增倍"]
+    },
+    {
+      "id": "dmg_lightning_x",
+      "name_zh": "闪电伤害增倍",
+      "category": "damage_mult",
+      "element": "lightning",
+      "bucket": "independent_x",
+      "aliases": ["闪电伤害增倍", "电伤增倍", "闪电伤害"]
+    },
+    {
+      "id": "dmg_cold_x",
+      "name_zh": "冰霜伤害增倍",
+      "category": "damage_mult",
+      "element": "cold",
+      "bucket": "independent_x",
+      "aliases": ["冰霜伤害增倍", "寒霜伤害增倍", "冰伤增倍", "冰霜伤害", "寒霜伤害"]
+    },
+    {
+      "id": "dmg_poison_x",
+      "name_zh": "毒素伤害增倍",
+      "category": "damage_mult",
+      "element": "poison",
+      "bucket": "independent_x",
+      "aliases": ["毒素伤害增倍", "毒伤增倍", "毒素伤害"]
+    },
+    {
+      "id": "dmg_shadow_x",
+      "name_zh": "暗影伤害增倍",
+      "category": "damage_mult",
+      "element": "shadow",
+      "bucket": "independent_x",
+      "aliases": ["暗影伤害增倍", "暗伤增倍", "暗影伤害"]
+    },
+    {
+      "id": "dmg_physical_x",
+      "name_zh": "物理伤害增倍",
+      "category": "damage_mult",
+      "element": "physical",
+      "bucket": "independent_x",
+      "aliases": ["物理伤害增倍", "物伤增倍", "物理伤害"]
+    },
+    {
+      "id": "dmg_holy_x",
+      "name_zh": "神圣伤害增倍",
+      "category": "damage_mult",
+      "element": "holy",
+      "bucket": "independent_x",
+      "aliases": ["神圣伤害增倍", "圣光伤害增倍", "神圣伤害"]
+    },
+    {
+      "id": "dmg_dot_x",
+      "name_zh": "持续性伤害增倍",
+      "category": "damage_mult",
+      "element": "dot",
+      "bucket": "independent_x",
+      "aliases": ["持续性伤害增倍", "持续伤害增倍", "持续性伤害", "持续伤害"]
+    },
+    {
+      "id": "dmg_crit_x",
+      "name_zh": "暴击伤害增倍",
+      "category": "damage_mult",
+      "element": "crit",
+      "bucket": "independent_x",
+      "aliases": ["暴击伤害增倍"]
+    },
+    {
+      "id": "dmg_crit_add",
+      "name_zh": "暴击伤害",
+      "category": "damage_add",
+      "element": "crit",
+      "bucket": "additive",
+      "aliases": ["暴击伤害", "暴伤"]
+    },
+    {
+      "id": "dmg_vuln_x",
+      "name_zh": "易伤伤害增倍",
+      "category": "damage_mult",
+      "element": "vulnerable",
+      "bucket": "independent_x",
+      "aliases": ["易伤伤害增倍"]
+    },
+    {
+      "id": "dmg_vuln_add",
+      "name_zh": "易伤伤害",
+      "category": "damage_add",
+      "element": "vulnerable",
+      "bucket": "additive",
+      "aliases": ["易伤伤害", "易伤"]
+    },
+    {
+      "id": "dmg_overpower_x",
+      "name_zh": "压制伤害增倍",
+      "category": "damage_mult",
+      "element": "overpower",
+      "bucket": "independent_x",
+      "aliases": ["压制伤害增倍", "压制伤害", "压制暴击伤害"]
+    },
+    {
+      "id": "dmg_all_add",
+      "name_zh": "全能伤害",
+      "category": "damage_add",
+      "element": "all",
+      "bucket": "additive",
+      "aliases": ["全能伤害", "全伤害", "所有伤害", "伤害"]
+    },
+    {
+      "id": "dmg_close",
+      "name_zh": "对近距敌人的伤害",
+      "category": "damage_add",
+      "element": "conditional",
+      "bucket": "additive",
+      "aliases": ["对近距敌人的伤害", "近距伤害", "对近距离敌人的伤害"]
+    },
+    {
+      "id": "dmg_distant",
+      "name_zh": "对远距敌人的伤害",
+      "category": "damage_add",
+      "element": "conditional",
+      "bucket": "additive",
+      "aliases": ["对远距敌人的伤害", "远距伤害", "对远距离敌人的伤害"]
+    },
+    {
+      "id": "dmg_elite",
+      "name_zh": "对精英的伤害",
+      "category": "damage_add",
+      "element": "conditional",
+      "bucket": "additive",
+      "aliases": ["对精英的伤害", "对精英敌人的伤害", "精英伤害"]
+    },
+    {
+      "id": "core_int",
+      "name_zh": "智力",
+      "category": "core_stat",
+      "element": "none",
+      "bucket": "main_stat",
+      "aliases": ["点智力", "智力"]
+    },
+    {
+      "id": "core_str",
+      "name_zh": "力量",
+      "category": "core_stat",
+      "element": "none",
+      "bucket": "main_stat",
+      "aliases": ["点力量", "力量"]
+    },
+    {
+      "id": "core_dex",
+      "name_zh": "敏捷",
+      "category": "core_stat",
+      "element": "none",
+      "bucket": "main_stat",
+      "aliases": ["点敏捷", "敏捷"]
+    },
+    {
+      "id": "core_will",
+      "name_zh": "意志",
+      "category": "core_stat",
+      "element": "none",
+      "bucket": "main_stat",
+      "aliases": ["点意志", "意志"]
+    },
+    {
+      "id": "core_all",
+      "name_zh": "全属性",
+      "category": "core_stat",
+      "element": "all",
+      "bucket": "main_stat",
+      "aliases": ["点全属性", "全属性", "所有属性", "点所有属性"]
+    },
+    {
+      "id": "life_max",
+      "name_zh": "生命上限",
+      "category": "defense",
+      "element": "none",
+      "bucket": "ehp",
+      "aliases": ["生命上限", "最大生命值", "生命值上限", "生命值"]
+    },
+    {
+      "id": "armor_flat",
+      "name_zh": "护甲值",
+      "category": "defense",
+      "element": "none",
+      "bucket": "ehp",
+      "aliases": ["护甲值", "护甲"]
+    },
+    {
+      "id": "armor_pct",
+      "name_zh": "总护甲",
+      "category": "defense",
+      "element": "none",
+      "bucket": "ehp",
+      "aliases": ["总护甲", "总护甲值", "护甲百分比"]
+    },
+    {
+      "id": "res_all",
+      "name_zh": "全元素抗性",
+      "category": "resistance",
+      "element": "all",
+      "bucket": "ehp",
+      "aliases": ["全元素抗性", "点全元素抗性", "所有元素抗性", "全抗性", "全抗"]
+    },
+    {
+      "id": "res_fire",
+      "name_zh": "火焰抗性",
+      "category": "resistance",
+      "element": "fire",
+      "bucket": "ehp",
+      "aliases": ["火焰抗性", "点火焰抗性"]
+    },
+    {
+      "id": "res_lightning",
+      "name_zh": "闪电抗性",
+      "category": "resistance",
+      "element": "lightning",
+      "bucket": "ehp",
+      "aliases": ["闪电抗性", "点闪电抗性"]
+    },
+    {
+      "id": "res_cold",
+      "name_zh": "冰霜抗性",
+      "category": "resistance",
+      "element": "cold",
+      "bucket": "ehp",
+      "aliases": ["冰霜抗性", "点冰霜抗性", "寒霜抗性"]
+    },
+    {
+      "id": "res_poison",
+      "name_zh": "毒素抗性",
+      "category": "resistance",
+      "element": "poison",
+      "bucket": "ehp",
+      "aliases": ["毒素抗性", "点毒素抗性"]
+    },
+    {
+      "id": "res_shadow",
+      "name_zh": "暗影抗性",
+      "category": "resistance",
+      "element": "shadow",
+      "bucket": "ehp",
+      "aliases": ["暗影抗性", "点暗影抗性"]
+    },
+    {
+      "id": "res_physical",
+      "name_zh": "物理抗性",
+      "category": "resistance",
+      "element": "physical",
+      "bucket": "ehp",
+      "aliases": ["物理抗性", "点物理抗性"]
+    },
+    {
+      "id": "dr_all",
+      "name_zh": "伤害减免",
+      "category": "damage_reduction",
+      "element": "all",
+      "bucket": "ehp",
+      "aliases": ["伤害减免", "全伤害减免", "所受伤害减免"]
+    },
+    {
+      "id": "dr_conditional",
+      "name_zh": "条件伤害减免",
+      "category": "damage_reduction",
+      "element": "conditional",
+      "bucket": "ehp",
+      "aliases": [
+        "近距敌人伤害减免",
+        "远距敌人伤害减免",
+        "强固时伤害减免",
+        "屏障存在时伤害减免",
+        "召唤物伤害减免",
+        "受伤时伤害减免"
+      ]
+    },
+    {
+      "id": "resource_max",
+      "name_zh": "资源上限",
+      "category": "resource",
+      "element": "none",
+      "bucket": "resource",
+      "aliases": [
+        "资源上限",
+        "法力上限",
+        "怒气上限",
+        "精魂上限",
+        "能量上限",
+        "精魄上限",
+        "精力上限",
+        "信仰上限",
+        "最大法力",
+        "最大怒气",
+        "最大能量",
+        "最大精魂",
+        "最大资源"
+      ]
+    },
+    {
+      "id": "resource_gen",
+      "name_zh": "资源生成",
+      "category": "resource",
+      "element": "none",
+      "bucket": "resource",
+      "aliases": [
+        "资源生成",
+        "资源生成量",
+        "法力生成",
+        "怒气生成",
+        "精魂生成",
+        "能量生成",
+        "精魄生成",
+        "基础资源生成量"
+      ]
+    },
+    {
+      "id": "resource_cost_red",
+      "name_zh": "资源消耗减免",
+      "category": "resource",
+      "element": "none",
+      "bucket": "resource",
+      "aliases": [
+        "资源消耗减免",
+        "法力消耗减免",
+        "怒气消耗减免",
+        "精魂消耗减免",
+        "能量消耗减免",
+        "精魄消耗减免"
+      ]
+    },
+    {
+      "id": "resource_regen",
+      "name_zh": "资源回复",
+      "category": "resource",
+      "element": "none",
+      "bucket": "resource",
+      "aliases": [
+        "资源回复",
+        "每秒资源",
+        "法力回复",
+        "每秒法力",
+        "怒气回复",
+        "每秒怒气",
+        "精魂回复",
+        "每秒精魂",
+        "能量回复",
+        "每秒能量"
+      ]
+    },
+    {
+      "id": "resource_on_kill",
+      "name_zh": "击杀回复主要资源",
+      "category": "resource",
+      "element": "none",
+      "bucket": "resource",
+      "aliases": [
+        "击杀回复主要资源",
+        "消灭获得法力",
+        "消灭获得怒气",
+        "消灭获得精魂",
+        "消灭获得能量",
+        "击杀回复法力"
+      ]
+    },
+    {
+      "id": "cdr_all",
+      "name_zh": "冷却时间缩减",
+      "category": "cooldown",
+      "element": "all",
+      "bucket": "utility",
+      "aliases": ["冷却时间缩减", "技能冷却时间缩减", "冷却缩减"]
+    },
+    {
+      "id": "attack_speed",
+      "name_zh": "攻击速度",
+      "category": "speed",
+      "element": "all",
+      "bucket": "as_frame",
+      "aliases": ["攻击速度", "攻速"]
+    },
+    {
+      "id": "crit_chance",
+      "name_zh": "暴击几率",
+      "category": "crit",
+      "element": "all",
+      "bucket": "crit",
+      "aliases": ["暴击几率", "暴击率"]
+    },
+    {
+      "id": "lucky_hit_chance",
+      "name_zh": "幸运一击几率",
+      "category": "lucky_hit",
+      "element": "all",
+      "bucket": "utility",
+      "aliases": ["幸运一击几率", "幸运一击触发几率"]
+    },
+    {
+      "id": "move_speed",
+      "name_zh": "移动速度",
+      "category": "mobility",
+      "element": "none",
+      "bucket": "utility",
+      "aliases": ["移动速度", "移速"]
+    },
+    {
+      "id": "dodge_chance",
+      "name_zh": "闪避几率",
+      "category": "defense",
+      "element": "none",
+      "bucket": "ehp",
+      "aliases": ["闪避几率", "闪避"]
+    },
+    {
+      "id": "barrier_gen",
+      "name_zh": "屏障生成",
+      "category": "defense",
+      "element": "none",
+      "bucket": "ehp",
+      "aliases": ["屏障生成", "屏障生成量"]
+    },
+    {
+      "id": "fortify_gen",
+      "name_zh": "强固生成量",
+      "category": "defense",
+      "element": "none",
+      "bucket": "ehp",
+      "aliases": ["强固生成量", "强固生成"]
+    },
+    {
+      "id": "skill_all",
+      "name_zh": "至所有技能",
+      "category": "skill_rank",
+      "element": "all",
+      "bucket": "skill_rank",
+      "aliases": ["至所有技能", "所有技能等级"]
+    },
+    {
+      "id": "skill_core_all",
+      "name_zh": "至所有核心技能",
+      "category": "skill_rank",
+      "element": "none",
+      "bucket": "skill_rank",
+      "aliases": ["至所有核心技能", "至核心技能", "核心技能等级"]
+    },
+    {
+      "id": "skill_mastery_all",
+      "name_zh": "至所有掌控技能",
+      "category": "skill_rank",
+      "element": "none",
+      "bucket": "skill_rank",
+      "aliases": ["至所有掌控技能", "至掌控技能", "掌控技能等级"]
+    },
+    {
+      "id": "skill_defensive_all",
+      "name_zh": "至所有防御技能",
+      "category": "skill_rank",
+      "element": "none",
+      "bucket": "skill_rank",
+      "aliases": ["至所有防御技能", "至防御技能", "防御技能等级"]
+    },
+    {
+      "id": "skill_conjuration_all",
+      "name_zh": "至所有召唤技能",
+      "category": "skill_rank",
+      "element": "none",
+      "bucket": "skill_rank",
+      "aliases": ["至所有召唤技能", "至召唤技能", "召唤技能等级"]
+    }
+  ],
+  "skill_categories": {
+    "skill_core_all": [
+      "链状闪电", "冰封球", "火球", "冰霜碎片", "焚烧",
+      "旋风斩", "先祖之锤", "扬石飞沙", "撕裂", "双持猛击",
+      "回旋刀锋", "乱射", "快射", "穿透射击", "乱舞",
+      "骨矛", "血矛", "血涌", "枯萎", "割裂",
+      "龙卷风", "雷暴", "山崩", "粉碎", "利爪撕扯",
+      "羽翼齐射", "飞羽", "尖刺", "碾压之手", "飞空"
+    ],
+    "skill_mastery_all": [
+      "陨石术", "球状闪电", "暴风雪", "火墙"
+    ],
+    "skill_defensive_all": [
+      "烈焰护盾", "寒冰甲", "传送术", "寒霜新星",
+      "钢铁之肤", "挑战怒吼", "集结呐喊", "大地践踏",
+      "大地壁垒", "旋风甲", "血性狂吼", "衰弱吼叫",
+      "血雾", "白骨牢笼", "暗影帷幕", "铁蒺藜"
+    ],
+    "skill_conjuration_all": [
+      "多头蛇", "冰刃", "闪电矛", "闪电长矛", "魔宠"
+    ]
+  },
+  "equivalence_rules": [
+    {
+      "id": "all_dmg_covers_single_and_element",
+      "type": "subsumes",
+      "from_concepts": ["dmg_all_x"],
+      "to_concepts": [
+        "dmg_single_x", "dmg_non_phys_x",
+        "dmg_fire_x", "dmg_lightning_x", "dmg_cold_x",
+        "dmg_poison_x", "dmg_shadow_x", "dmg_physical_x", "dmg_holy_x",
+        "dmg_dot_x"
+      ],
+      "slots": "all_slots",
+      "weight": 1.0,
+      "reason_zh": "全伤害增倍在所有部位完全等效覆盖单系/单体伤害增倍"
+    },
+    {
+      "id": "single_target_and_all_dmg_equiv_on_offensive_slots",
+      "type": "bidirectional_slot_equiv",
+      "from_concepts": ["dmg_single_x"],
+      "to_concepts": ["dmg_all_x"],
+      "slots": "offensive_slots",
+      "weight": 1.0,
+      "reason_zh": "该输出部位单体伤害增倍与全伤害增倍效用一致"
+    },
+    {
+      "id": "matching_element_equiv_all_dmg_on_offensive_slots",
+      "type": "element_slot_equiv",
+      "from_concepts": [
+        "dmg_fire_x", "dmg_lightning_x", "dmg_cold_x",
+        "dmg_poison_x", "dmg_shadow_x", "dmg_physical_x", "dmg_holy_x"
+      ],
+      "to_concepts": ["dmg_all_x", "dmg_single_x", "dmg_non_phys_x"],
+      "slots": "offensive_slots",
+      "weight": 1.0,
+      "require_build_element_match": true,
+      "reason_zh": "与当前 BD 主输出元素一致，在该部位与全伤害/单体伤害增倍效用一致"
+    },
+    {
+      "id": "non_phys_covers_elements",
+      "type": "subsumes",
+      "from_concepts": ["dmg_non_phys_x"],
+      "to_concepts": ["dmg_fire_x", "dmg_lightning_x", "dmg_cold_x", "dmg_poison_x", "dmg_shadow_x"],
+      "slots": "all_slots",
+      "weight": 1.0,
+      "reason_zh": "非物理伤害增倍完全覆盖五大元素伤害增倍"
+    },
+    {
+      "id": "all_dmg_add_covers_conditional_add",
+      "type": "subsumes",
+      "from_concepts": ["dmg_all_add"],
+      "to_concepts": ["dmg_close", "dmg_distant", "dmg_elite"],
+      "slots": "all_slots",
+      "weight": 0.95,
+      "reason_zh": "全能伤害无条件覆盖近距/远距/精英条件增伤"
+    },
+    {
+      "id": "all_stats_covers_main_stat",
+      "type": "subsumes",
+      "from_concepts": ["core_all"],
+      "to_concepts": ["core_int", "core_str", "core_dex", "core_will"],
+      "slots": "all_slots",
+      "weight": 0.85,
+      "reason_zh": "全属性可等效替代单主属性，并同步满足巅峰稀有节点门槛"
+    },
+    {
+      "id": "all_res_covers_single_res",
+      "type": "subsumes",
+      "from_concepts": ["res_all"],
+      "to_concepts": ["res_fire", "res_lightning", "res_cold", "res_poison", "res_shadow", "res_physical"],
+      "slots": "all_slots",
+      "weight": 1.0,
+      "reason_zh": "全元素抗性完全覆盖单系元素抗性"
+    },
+    {
+      "id": "dr_all_covers_conditional_dr",
+      "type": "subsumes",
+      "from_concepts": ["dr_all"],
+      "to_concepts": ["dr_conditional"],
+      "slots": "all_slots",
+      "weight": 1.0,
+      "reason_zh": "全局伤害减免完全覆盖条件类伤害减免"
+    },
+    {
+      "id": "armor_flat_and_pct_equiv",
+      "type": "bidirectional_slot_equiv",
+      "from_concepts": ["armor_pct"],
+      "to_concepts": ["armor_flat"],
+      "slots": "defensive_slots",
+      "weight": 0.9,
+      "reason_zh": "百分比护甲与固定护甲值在护甲达标前等效"
+    }
+  ]
+}
